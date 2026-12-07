@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" font-family="Arial, Helvetica, sans-serif">
+  <title>Mockup do totem</title>
+  <rect width="800" height="520" fill="#f4f7fa"/>
+  <text x="400" y="60" text-anchor="middle" font-size="34" font-weight="700" fill="#14202b">Retire sua senha</text>
+  <text x="400" y="92" text-anchor="middle" font-size="18" fill="#55616d">Toque na opção desejada. Nenhum dado pessoal é solicitado.</text>
+  <rect x="40" y="130" width="220" height="300" rx="16" fill="#b3261e"/>
+  <text x="150" y="240" text-anchor="middle" font-size="54" font-weight="800" fill="#fff">SP</text>
+  <text x="150" y="285" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Prioritária</text>
+  <text x="150" y="320" text-anchor="middle" font-size="14" fill="#fff">Idosos, gestantes, PCD</text>
+  <rect x="290" y="130" width="220" height="300" rx="16" fill="#0b5fa5"/>
+  <text x="400" y="240" text-anchor="middle" font-size="54" font-weight="800" fill="#fff">SG</text>
+  <text x="400" y="285" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Geral</text>
+  <text x="400" y="320" text-anchor="middle" font-size="14" fill="#fff">Atendimento geral</text>
+  <rect x="540" y="130" width="220" height="300" rx="16" fill="#1b7a46"/>
+  <text x="650" y="240" text-anchor="middle" font-size="54" font-weight="800" fill="#fff">SE</text>
+  <text x="650" y="285" text-anchor="middle" font-size="24" font-weight="700" fill="#fff">Retirada de Exames</text>
+  <text x="650" y="320" text-anchor="middle" font-size="14" fill="#fff">Retirar resultados</text>
+  <text x="400" y="480" text-anchor="middle" font-size="14" fill="#55616d">Sem conexão: botões desabilitados e aviso "Procure a recepção"</text>
+</svg>
